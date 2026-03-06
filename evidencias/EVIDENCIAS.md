@@ -13,3 +13,9 @@ o	Nota: Como el PDF dice que no se necesita revisores ni colaboradores, desmarca
 ¿Por qué es recomendable proteger la rama principal en un proyecto real?
 
 Para evitar que código con errores, bugs o sin revisar llegue directamente a producción, asegurando la calidad del software.
+
+Justificación del .gitignore:
+
+*.log: Se ignoran para evitar subir archivos de registro de ejecución que cambian constantemente, ensucian el historial y solo son útiles en la máquina local.
+
+__pycache__/: Se ignora porque contiene bytecode precompilado generado automáticamente por Python. No es código fuente y cada desarrollador lo generará automáticamente al ejecutar el proyecto en su propio entorno.

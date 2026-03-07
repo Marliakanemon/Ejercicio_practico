@@ -1,0 +1,17 @@
+*   8d424d0 Resuelve conflicto integrando suma y resta
+|\  
+| *   6f0b870 Merge pull request #3 from Marliakanemon/feature/suma
+| |\  
+| | * f8c2cc7 Se añade la función info y suma
+| |/  
+* / b216f06 Se añadio la función info y resta
+|/  
+*   d9cae75 Merge pull request #2 from Marliakanemon/feature/gitignore
+|\  
+| * ffa1410 Se crea el archivo .gitignore con reglas y evidencias en de git status en evidencias/EVIDENCIAS.md
+|/  
+*   3f33c16 Merge pull request #1 from Marliakanemon/evidencias-proteccion
+|\  
+| * a0e93fa Se añade archivo de evidencias de protección de rama main
+|/  
+* 7aaa382 Archivo README.md creado

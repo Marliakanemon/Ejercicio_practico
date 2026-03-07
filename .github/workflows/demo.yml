@@ -1,0 +1,16 @@
+name: Demo Workflow
+
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: 'Tu nombre y apellidos'
+        required: true
+        type: string
+
+jobs:
+  imprimir-nombre:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mostrar nombre completo
+        run: echo "El nombre introducido es ${{ inputs.nombre }}"
